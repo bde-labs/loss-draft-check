@@ -1,0 +1,12 @@
+{
+ "profile": "fannie-b-5-01-2023-07-12",
+ "days_delinquent_at_loss": 0,
+ "can_rebuild": false,
+ "borrower_repairs": true,
+ "threshold_base": "dwelling_only",
+ "rounding": "half_up",
+ "proceeds": [{"id": "P1", "date": "2026-01-10", "dwelling": "95000.00", "contents": "0.00", "living_expenses": "0.00"}],
+ "payoff": {"upb": "210000.00", "accrued_interest": "0.00", "advances": "0.00"},
+ "inspections": [],
+ "draws": [{"date": "2026-02-01", "amount": "95000.00", "purpose": "repair"}]
+}
