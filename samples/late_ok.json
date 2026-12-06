@@ -1,0 +1,12 @@
+{
+ "profile": "freddie-8202.5-2025-09-10",
+ "days_delinquent_at_loss": 31,
+ "can_rebuild": true,
+ "borrower_repairs": true,
+ "threshold_base": "dwelling_only",
+ "rounding": "half_up",
+ "proceeds": [{"id": "P1", "date": "2026-01-10", "dwelling": "40000.04", "contents": "0.00", "living_expenses": "0.00"}],
+ "payoff": {"upb": "210000.00", "accrued_interest": "0.00", "advances": "0.00"},
+ "inspections": [{"date": "2026-02-20", "kind": "physical", "final": false}, {"date": "2026-06-01", "kind": "physical", "final": true}],
+ "draws": [{"date": "2026-02-01", "amount": "10000.00", "purpose": "repair"}, {"date": "2026-03-01", "amount": "10000.01", "purpose": "repair"}, {"date": "2026-04-01", "amount": "10000.01", "purpose": "repair"}, {"date": "2026-05-01", "amount": "10000.01", "purpose": "repair"}, {"date": "2026-06-01", "amount": "0.01", "purpose": "repair"}]
+}
