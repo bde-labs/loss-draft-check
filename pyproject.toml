@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loss-draft-check"
+version = "0.1.0"
+description = "Check mortgage insurance loss-draft repair draws against one restated rule set."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["mortgage", "loss-draft", "insurance", "draws", "json", "cli", "servicing"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+loss-draft-check = "loss_draft_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/loss-draft-check"
+Repository = "https://github.com/bde-labs/loss-draft-check"
+Issues = "https://github.com/bde-labs/loss-draft-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["loss_draft_check*"]
